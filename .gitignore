@@ -1,0 +1,5 @@
+.env
+bckp/
+datos/
+config/odoo.conf
+odooUser.txt

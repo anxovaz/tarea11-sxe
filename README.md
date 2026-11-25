@@ -68,7 +68,7 @@ Las importo, le doy a probar (sin problemas) e importo:
 
 ### Paso 3
 
-Utilizo la siguiente oja de cálculo para importar:
+Utilizo la siguiente hoja de cálculo para importar:
 
 ![empresasyautonomos](./imgs/empresasyautonomos.png)
 

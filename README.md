@@ -119,7 +119,7 @@ Veo la columna de `IDs`:
 
 Creo el siguiente excel para los productos (sin el `Pack puesto de trabajo` ya que se hará en el `Paso 8`):
 
-![excel-productos](./imgs/excel-productos.png)
+![excel-productos](./imgs/excel_productos.png)
 
 Lo importo en `Inventario->Productos` estableciendo `consu` con `Bienes`:
 
@@ -129,7 +129,15 @@ Lo importo en `Inventario->Productos` estableciendo `consu` con `Bienes`:
 
 #### `SV-001`
 
+Primero activo la opción de `Unidades de mediads y embalajes` en ajustes y después en la ficha de `Hora de soporte técnico` pongo `Por Horas` en `Precuio de Venta`. 
 
+![sv001](./imgs/sv001.png)
+
+### `KIT-001` 
+
+Creo el kit con tipo de Producto `Combinación` y opciones de combinaciones que salen en la hoja `Composición de packs`
+
+![pack](./imgs/packPuestoTrabajo.png)
 
 
 

@@ -119,11 +119,16 @@ Veo la columna de `IDs`:
 
 Creo el siguiente excel para los productos (sin el `Pack puesto de trabajo` ya que se hará en el `Paso 8`):
 
-![excel-productos](./imgs/excel_productos.png)
+![excel-productos](./imgs/excel-productos.png)
 
 Lo importo en `Inventario->Productos` estableciendo `consu` con `Bienes`:
 
 ![productos](./imgs/productos.png)
+
+### Paso 8
+
+#### `SV-001`
+
 
 
 
@@ -140,7 +145,7 @@ Lo importo en `Inventario->Productos` estableciendo `consu` con `Bienes`:
 
 Al importar el excel con productos los productos que no tenían proveedor daban fallo al importarlos porque el campo `seller_ids/price` tenían ceros, para solucionarlo simplemente quité los ceros y deje las celdas vacías.
 
-![error](./imgs/err1.png)
+![error](./imgs/error1.png)
 
 ## Bibliografía y uso de IA
 

@@ -104,6 +104,43 @@ Entro en una de las categorías:
 
 ![perifericos](./imgs/perifericos.png)
 
+### Paso 6
+
+Entro en `Facturación->Configuración->Impuestos`, selecciono los IVAs de `21% y 4% de bienes y servicios`. marco la casilla de `Quiero actualizar datos` y le doy a exportar:
+
+![export-impuestos](./imgs/export-impuestos.png)
+
+Veo la columna de `IDs`:
+
+![idsimpuestos](./imgs/idsimpuestos.png)
+
+
+### Paso 7
+
+Creo el siguiente excel para los productos (sin el `Pack puesto de trabajo` ya que se hará en el `Paso 8`):
+
+![excel-productos](./imgs/excel_productos.png)
+
+Lo importo en `Inventario->Productos` estableciendo `consu` con `Bienes`:
+
+![productos](./imgs/productos.png)
+
+
+
+
+
+
+
+
+
+
+## Errores cometidos
+
+### Apartado 5 - Paso 7
+
+Al importar el excel con productos los productos que no tenían proveedor daban fallo al importarlos porque el campo `seller_ids/price` tenían ceros, para solucionarlo simplemente quité los ceros y deje las celdas vacías.
+
+![error](./imgs/err1.png)
 
 ## Bibliografía y uso de IA
 

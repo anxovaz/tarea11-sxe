@@ -151,7 +151,9 @@ Para `Tecnologías do Minho` hago lo mismo pero estableciendo `Régimen Intracom
 
 ## Apartado 6
 
+Realizo la copia de la base de datos y creo la primera factura con los datos de la hoja `Facturas Emitidas` y la envío.
 
+![factura1](./imgs/factura1.png)
 
 
 

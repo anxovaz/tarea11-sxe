@@ -139,7 +139,17 @@ Creo el kit con tipo de Producto `Combinación` y opciones de combinaciones que 
 
 ![pack](./imgs/packPuestoTrabajo.png)
 
+### Posiciones Fiscales
 
+Entro en la ficha de `Ferretería O Castro` y en la sección de `Ventas y Compras/Posición Fiscal` pongo `Recargo de Equivalencia`.
+
+![posición-fiscal](./imgs/posfical.png)
+
+Para `Tecnologías do Minho` hago lo mismo pero estableciendo `Régimen Intracomunitario`.
+
+![régimen-intracomunitario](./imgs/regintracom.png)
+
+## Apartado 6
 
 
 

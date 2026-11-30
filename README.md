@@ -8,41 +8,47 @@
 
 - SXE
 
-## Apartado 4
+## Ejercicio 1 - Dependencias
 
-### Paso 1
+Instalo únicamente el módulo de facturación y veo los módulos que quedan instalados.
+
+![fact](./imgs/inst-fact.png)
+
+## Ejercicio 2 - Configuración
+
+### Paso 1 - Datos de la empresa
 
 Modifico la compañía para que se vea así:
 
 ![paso1](./imgs/apartado4p1.png)
 
-### Paso 2
+### Paso 2 - Ajustes de facturación
 
 Compruebo la localización fiscal y los impuestos predeterminados.
 
 ![paso2](./imgs/apartado4p2.png)
 
-### Paso 3
+### Paso 3 - Cuenta bancaria
 
 Escribo el IBAN bancario de la hoja Empresa en el diario `Banco`:
 
 ![paso3](./imgs/apartado4p3.png)
 
-### Paso 4
+### Paso 4 - Diseño de las facturas
 
 Creo un cliente y un producto para poder hacer una factura, al rellenarla e imprimirla me pide que escoja un diseño, una vez escogido compruebo los datos de la factura.
 
 ![paso4](./imgs/apartado4p4.png)
 
-### Paso 5
+### Paso 5 - Mostrar las funciones contables
 
 Activo modo desarrollador añadiendo en la url `?debug=1`, después en los permisos de mi usuario selecciono `Mostrar características de contabilidad completas`:
 
 ![paso5](./imgs/apartado4p5.png)
 
-## Apartado 5
+## Ejercicio 3 - Importación
 
-### Paso 1
+### Paso 1 - Cómo funciona el importador
 
 Descargo la plantilla de importación de odoo y completo los datos de la siguiente forma:
 
@@ -56,7 +62,7 @@ Al importarlos me los muestra de la siguiennte forma:
 
 ![resultado](./imgs/resultado_importacion_contactos.png)
 
-### Paso 2
+### Paso 2 - Etiquetas de contacto
 
 Usando la función `CONCATENAR` creo la siguiente tabla con todas las etiquetas definidas:
 
@@ -66,7 +72,7 @@ Las importo, le doy a probar (sin problemas) e importo:
 
 ![etiquetas-import](./imgs/import-etiquetas.png)
 
-### Paso 3
+### Paso 3 - Empresas y autónomos
 
 Utilizo la siguiente hoja de cálculo para importar:
 
@@ -78,7 +84,7 @@ Resultado:
 
 ![empresasyautónomosimport](./imgs/empresasyautonomos-import.png)
 
-### Paso 4
+### Paso 4 - Personas de contacto
 
 Creo la siguiente oja de excel y la importo:
 
@@ -90,7 +96,7 @@ Al abrir una empresa me salen sus contactos:
 
 ![empresa-contactos](./imgs/empresa-contactos.png)
 
-### Paso 5
+### Paso 5 - Categorías de producto y cuentas contables
 
 Entro en `Facturación->Configuración->Plan Contable` y filtro la búsqueda con los valores `700`, `750` y `600`.
 
@@ -104,7 +110,7 @@ Entro en una de las categorías:
 
 ![perifericos](./imgs/perifericos.png)
 
-### Paso 6
+### Paso 6 - Los ID de los impuestos
 
 Entro en `Facturación->Configuración->Impuestos`, selecciono los IVAs de `21% y 4% de bienes y servicios`. marco la casilla de `Quiero actualizar datos` y le doy a exportar:
 
@@ -115,7 +121,7 @@ Veo la columna de `IDs`:
 ![idsimpuestos](./imgs/idsimpuestos.png)
 
 
-### Paso 7
+### Paso 7 - Productos
 
 Creo el siguiente excel para los productos (sin el `Pack puesto de trabajo` ya que se hará en el `Paso 8`):
 
@@ -125,7 +131,7 @@ Lo importo en `Inventario->Productos` estableciendo `consu` con `Bienes`:
 
 ![productos](./imgs/productos.png)
 
-### Paso 8
+### Paso 8 - Ajustes a mano
 
 #### `SV-001`
 
@@ -149,11 +155,14 @@ Para `Tecnologías do Minho` hago lo mismo pero estableciendo `Régimen Intracom
 
 ![régimen-intracomunitario](./imgs/regintracom.png)
 
-## Apartado 6
+## Ejercicio 4 - Numeración
 
 Realizo la copia de la base de datos y creo la primera factura con los datos de la hoja `Facturas Emitidas` y la envío.
 
 ![factura1](./imgs/factura1.png)
+
+
+## Ejercicio 5 - Facturas
 
 
 

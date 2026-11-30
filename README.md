@@ -199,6 +199,10 @@ Creo las facturas recibidas con la oonformación de la hoja `Facturas recibidas`
 | Facturas emitidas | Nº factura, Fecha, Cliente, NIF, Referencia, Concepto, Cantidad, Precio unitario, Dto. %, IVA, Base línea, Estado | Número, Nombre de la empresa a mostrar en la factura, Fecha de factura, Fecha de vencimiento, Importe base con signo en la moneda, Total con signo en moneda, Estado en pago | No se muestran los productos o servicios vendidos |
 | Facturas recibidas | Nº factura proveedor, Fecha, Proveedor, NIF, Referencia, Concepto, Cantidad, Precio unitario, IVA, Retención, Base línea, Estado |Número, Nombre de la empresa a mostrar en la factura, Fecha de factura, Fecha de vencimiento, Referencia, Importe base con signo en la moneda, Total con signo en moneda, Estado en pago | No cambian prácticamente nada a excepción de los números de las facturas (los que asigna odoo, no los de referencia) y los productos o servicios comprados |
 
+Para exportar datos a una gestoría eliminaria campos sensibles como teléfonos o correos, por ejemplo (proveedores):
+
+![proveedores-ej](./imgs/ejemplo%20proveedores.png)
+
 ## Errores cometidos
 
 ### Apartado 5 - Paso 7

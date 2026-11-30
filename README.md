@@ -213,14 +213,29 @@ Una vez instalada al entrar me pone que el único empleado es el Administrador, 
 
 ![video](./imgs/gif-ejercicio7.gif)
 
+## Ejercicio 8 - Copia Final
 
-## Errores cometidos
+Entro en `http://localhost:8069/web/database/manager` y le doy a `Backup` en la base de datos `real`.
 
-### Apartado 5 - Paso 7
+### Claves
 
-Al importar el excel con productos los productos que no tenían proveedor daban fallo al importarlos porque el campo `seller_ids/price` tenían ceros, para solucionarlo simplemente quité los ceros y deje las celdas vacías.
+Master Password: 123456
 
-![error](./imgs/error1.png)
+DB name: odoo
+
+### `HASH sha256`
+
+2b20e93b98e8f29f53f60b002b4dc8d541e2a53cb5576f2eebc331b26961ac72 123456_odoo_2026-11-30_19-37-53.zip
+
+
+## Incidencias
+
+| Fecha | Síntoma | Causa | Solución |
+| :--- | :--- | :--- | :--- |
+| 26/11 | Los productos no tenían proveedor | En el campo `seller_ids/price` puse todo ceros | La solución fué eliminar los ceros y dejarlos en blanco |
+| 26/11 | Varios errores de importación | Los errores se producián al equivocarme entre mayúsculas/minúsculas o al poner espacios al principio en las importaciones | Ver el error que mostraba odoo al darle a `Probar` y prestar atención a esos detalles |
+| 30/11 | Factura incompleta | En su momento al crear la primera factura (ejercicio 5) se me olvidó agregarle el resto de productos (sólo agregé el primero) | Convertirla a Borrador, corregirla y confirmarla nuevamente |
+
 
 ## Bibliografía y uso de IA
 

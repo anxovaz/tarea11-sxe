@@ -164,8 +164,27 @@ Realizo la copia de la base de datos y creo la primera factura con los datos de 
 
 ## Ejercicio 5 - Facturas
 
+### Paso 1 - Facturas emitidas
 
+Creo las facturas con los datos de la hoja `Facturas Emitidas`.
 
+![facturas-creadas](./imgs/facturas-creadas.png)
+
+![pdf](./imgs/facturapdf.png)
+
+![0103](./imgs/factura0103.png)
+
+![fact-intracom](./imgs/fact-intracom.png)
+
+>PD: tuve que convertir a borrador la primera factura (`F2026-0101`) para añadirle los productos que me había olvidado, después de añadirlos la confirmé de nuevo
+
+### Paso 2 - Facturas recibidas
+
+Creo las facturas recibidas con la oonformación de la hoja `Facturas recibidas`.
+
+![fact-recibidas](./imgs/fact-recibidas.png)
+
+![fact-marta](./imgs/fact-marta.png)
 
 
 ## Errores cometidos
@@ -183,4 +202,10 @@ Al importar el excel con productos los productos que no tenían proveedor daban 
     Prompt: ¿Cómo miro los códigos completos dentro del plan contable?
 
     Uso: Consulta para el Apartado 5 Paso 5
+
+- Gemini - Descuentos en facturas
+
+    Prompt: ¿Cómo pongo descuentos en una factura de odoo?
+
+    Uso: Consulta para Apartado 7 Paso 1
 

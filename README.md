@@ -58,7 +58,7 @@ Al importarlos (y darle a probar) me dice que no existen las empresas que indiqu
 
 ![contactos-odoo](./imgs/import_contactos_odoo.png)
 
-Al importarlos me los muestra de la siguiennte forma:
+Al importarlos me los muestra de la siguiente forma:
 
 ![resultado](./imgs/resultado_importacion_contactos.png)
 
@@ -68,7 +68,7 @@ Usando la función `CONCATENAR` creo la siguiente tabla con todas las etiquetas 
 
 ![etiquetas-excel](./imgs/etiquetas-excel.png)
 
-Las importo, le doy a probar (sin problemas) e importo:
+Subo el excel, le doy a probar (sin problemas) e importo:
 
 ![etiquetas-import](./imgs/import-etiquetas.png)
 
@@ -86,7 +86,7 @@ Resultado:
 
 ### Paso 4 - Personas de contacto
 
-Creo la siguiente oja de excel y la importo:
+Creo la siguiente hoja de excel y la importo:
 
 ![excelpersonascontactos](./imgs/excel-personas-contactos.png)
 
@@ -135,7 +135,7 @@ Lo importo en `Inventario->Productos` estableciendo `consu` con `Bienes`:
 
 #### `SV-001`
 
-Primero activo la opción de `Unidades de mediads y embalajes` en ajustes y después en la ficha de `Hora de soporte técnico` pongo `Por Horas` en `Precuio de Venta`. 
+Primero activo la opción de `Unidades de medidas y embalajes` en ajustes y después en la ficha de `Hora de soporte técnico` pongo `Por Horas` en `Precio de Venta`. 
 
 ![sv001](./imgs/sv001.png)
 
@@ -180,7 +180,7 @@ Creo las facturas con los datos de la hoja `Facturas Emitidas`.
 
 ### Paso 2 - Facturas recibidas
 
-Creo las facturas recibidas con la oonformación de la hoja `Facturas recibidas`.
+Creo las facturas recibidas con la información de la hoja `Facturas recibidas`.
 
 ![fact-recibidas](./imgs/fact-recibidas.png)
 
@@ -194,12 +194,12 @@ Creo las facturas recibidas con la oonformación de la hoja `Facturas recibidas`
 | :--- | :--- | :--- | :--- |
 | Clientes | Nombre, NIF,Dirección, C.P., Población,Provincia, País,Teléfono, Correo,Web,Tipo, Observaciones | Avatar 128, Nombre completo, correo electrónico, teléfono, Actividades, País y Estadísticas | Muchos de los campos de la hoja de parguelaplus ya hacen referencia a los de la pestaña Contactos |
 | Proveedores | Código, Razón social / Nombre, NIF, Dirección, C.P.	Población, Provincia, País, Teléfono, Correo, Web, Tipo, Observaciones | Avatar 128, Nombre completo, Correo electrónico, Teléfono, Actividades, País, Estadísticas | Pasa lo mismo que con los clientes |
-| Personas de contacto | Código, Nombre y apellidos, Empresa (código), Empresa, Puesto, Teléfono, Correo | Avatar 128, Nombre completo, Correo electrónico, Teléfono, Actividades, País, Estadísticas | Los datos son casi los mismos a exceptuar los de Pais y web que los recoge por referencia a las empresas para las que trabajan |
+| Personas de contacto | Código, Nombre y apellidos, Empresa (código), Empresa, Puesto, Teléfono, Correo | Avatar 128, Nombre completo, Correo electrónico, Teléfono, Actividades, País, Estadísticas | Los datos son casi los mismos a exceptuar los de País y web que los recoge por referencia a las empresas para las que trabajan |
 | Productos | Referencia, Descripción, Tipo, ¿Control de stock?, Familia, PVP (sin IVA), Coste, IVA, Código de barras, Unidad, Se compra, Se vende, Proveedor habitual | Moneda, Estado de la actividad, Categoría de producto, Favorito, Nombre, Referencia interna, N.° de variantes de producto, Precio de venta, Cantidad real, Unidad, Imagen 128, Última actualización el, Mostrar botón de estado de cantidad real | Cambian campos como Tipo o Favorito |
 | Facturas emitidas | Nº factura, Fecha, Cliente, NIF, Referencia, Concepto, Cantidad, Precio unitario, Dto. %, IVA, Base línea, Estado | Número, Nombre de la empresa a mostrar en la factura, Fecha de factura, Fecha de vencimiento, Importe base con signo en la moneda, Total con signo en moneda, Estado en pago | No se muestran los productos o servicios vendidos |
 | Facturas recibidas | Nº factura proveedor, Fecha, Proveedor, NIF, Referencia, Concepto, Cantidad, Precio unitario, IVA, Retención, Base línea, Estado |Número, Nombre de la empresa a mostrar en la factura, Fecha de factura, Fecha de vencimiento, Referencia, Importe base con signo en la moneda, Total con signo en moneda, Estado en pago | No cambian prácticamente nada a excepción de los números de las facturas (los que asigna odoo, no los de referencia) y los productos o servicios comprados |
 
-Para exportar datos a una gestoría eliminaria campos sensibles como teléfonos o correos, por ejemplo (proveedores):
+Para exportar datos a una gestoría eliminaría campos sensibles como teléfonos o correos, por ejemplo (proveedores):
 
 ![proveedores-ej](./imgs/ejemplo%20proveedores.png)
 
@@ -232,9 +232,9 @@ DB name: odoo
 
 | Fecha | Síntoma | Causa | Solución |
 | :--- | :--- | :--- | :--- |
-| 26/11 | Los productos no tenían proveedor | En el campo `seller_ids/price` puse todo ceros | La solución fué eliminar los ceros y dejarlos en blanco |
-| 26/11 | Varios errores de importación | Los errores se producián al equivocarme entre mayúsculas/minúsculas o al poner espacios al principio en las importaciones | Ver el error que mostraba odoo al darle a `Probar` y prestar atención a esos detalles |
-| 30/11 | Factura incompleta | En su momento al crear la primera factura (ejercicio 5) se me olvidó agregarle el resto de productos (sólo agregé el primero) | Convertirla a Borrador, corregirla y confirmarla nuevamente |
+| 26/11 | Los productos no tenían proveedor | En el campo `seller_ids/price` puse todo ceros | La solución fue eliminar los ceros y dejarlos en blanco |
+| 26/11 | Varios errores de importación | Los errores se producían al equivocarme entre mayúsculas/minúsculas o al poner espacios al principio en las importaciones | Ver el error que mostraba odoo al darle a `Probar` y prestar atención a esos detalles |
+| 30/11 | Factura incompleta | En su momento al crear la primera factura (ejercicio 5) se me olvidó agregarle el resto de productos (sólo agregué el primero) | Convertirla a Borrador, corregirla y confirmarla nuevamente |
 
 
 ## Bibliografía y uso de IA

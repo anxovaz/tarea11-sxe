@@ -211,7 +211,7 @@ Para instalarla me voy a la sección de `Aplicaciones` y me fijo que pongo `Acti
 
 Una vez instalada al entrar me pone que el único empleado es el Administrador, así que decido crear uno nuevo.
 
-![video](./imgs/video-modadicional.mp4)
+![video](./imgs/gif-ejercicio7.gif)
 
 
 ## Errores cometidos

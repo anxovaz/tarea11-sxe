@@ -203,6 +203,17 @@ Para exportar datos a una gestoría eliminaria campos sensibles como teléfonos 
 
 ![proveedores-ej](./imgs/ejemplo%20proveedores.png)
 
+## Ejercicio 7 - Módulo Adicional
+
+Escogí la aplicación de `Empleados` ya que creo que sería buena idea tener un registro de los empleados de la compañía.
+
+Para instalarla me voy a la sección de `Aplicaciones` y me fijo que pongo `Activar` (gratuito) y la activo.
+
+Una vez instalada al entrar me pone que el único empleado es el Administrador, así que decido crear uno nuevo.
+
+![video](./imgs/video-modadicional.mp4)
+
+
 ## Errores cometidos
 
 ### Apartado 5 - Paso 7
@@ -212,6 +223,10 @@ Al importar el excel con productos los productos que no tenían proveedor daban 
 ![error](./imgs/error1.png)
 
 ## Bibliografía y uso de IA
+
+- OdooDocs - Aplicación Empleados
+
+    web: https://www.odoo.com/documentation/19.0/es_419/applications/hr/employees.html
 
 - Gemini - Plan contable
 

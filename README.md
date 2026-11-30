@@ -186,6 +186,18 @@ Creo las facturas recibidas con la oonformación de la hoja `Facturas recibidas`
 
 ![fact-marta](./imgs/fact-marta.png)
 
+## Ejercicio 6 - Exportación y verificación
+
+>Todas las hojas de excel de exportación se encuentran en `datos/exportacion` con el nombre `ej6-TIPO.xlsx`
+
+| Modelo | Filas en la hoja | Registros en Odoo | Diferencia y causa |
+| :--- | :--- | :--- | :--- |
+| Clientes | Nombre, NIF,Dirección, C.P., Población,Provincia, País,Teléfono, Correo,Web,Tipo, Observaciones | Avatar 128, Nombre completo, correo electrónico, teléfono, Actividades, País y Estadísticas | Muchos de los campos de la hoja de parguelaplus ya hacen referencia a los de la pestaña Contactos |
+| Proveedores | Código, Razón social / Nombre, NIF, Dirección, C.P.	Población, Provincia, País, Teléfono, Correo, Web, Tipo, Observaciones | Avatar 128, Nombre completo, Correo electrónico, Teléfono, Actividades, País, Estadísticas | Pasa lo mismo que con los clientes |
+| Personas de contacto | Código, Nombre y apellidos, Empresa (código), Empresa, Puesto, Teléfono, Correo | Avatar 128, Nombre completo, Correo electrónico, Teléfono, Actividades, País, Estadísticas | Los datos son casi los mismos a exceptuar los de Pais y web que los recoge por referencia a las empresas para las que trabajan |
+| Productos | Referencia, Descripción, Tipo, ¿Control de stock?, Familia, PVP (sin IVA), Coste, IVA, Código de barras, Unidad, Se compra, Se vende, Proveedor habitual | Moneda, Estado de la actividad, Categoría de producto, Favorito, Nombre, Referencia interna, N.° de variantes de producto, Precio de venta, Cantidad real, Unidad, Imagen 128, Última actualización el, Mostrar botón de estado de cantidad real | Cambian campos como Tipo o Favorito |
+| Facturas emitidas | Nº factura, Fecha, Cliente, NIF, Referencia, Concepto, Cantidad, Precio unitario, Dto. %, IVA, Base línea, Estado | Número, Nombre de la empresa a mostrar en la factura, Fecha de factura, Fecha de vencimiento, Importe base con signo en la moneda, Total con signo en moneda, Estado en pago | No se muestran los productos o servicios vendidos |
+| Facturas recibidas | Nº factura proveedor, Fecha, Proveedor, NIF, Referencia, Concepto, Cantidad, Precio unitario, IVA, Retención, Base línea, Estado |Número, Nombre de la empresa a mostrar en la factura, Fecha de factura, Fecha de vencimiento, Referencia, Importe base con signo en la moneda, Total con signo en moneda, Estado en pago | No cambian prácticamente nada a excepción de los números de las facturas (los que asigna odoo, no los de referencia) y los productos o servicios comprados |
 
 ## Errores cometidos
 
@@ -208,4 +220,10 @@ Al importar el excel con productos los productos que no tenían proveedor daban 
     Prompt: ¿Cómo pongo descuentos en una factura de odoo?
 
     Uso: Consulta para Apartado 7 Paso 1
+
+- Gemini - Tabla Ejercicio 6
+
+    Prompt: Convierte esta tabla a markdown (adjuntada captura de tabla Apartado 8)
+
+    Uso: Convertir la tabla a markdown
 
